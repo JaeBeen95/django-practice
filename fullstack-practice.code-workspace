@@ -1,0 +1,32 @@
+{
+  "folders": [
+    {
+      "name": "frontend",
+      "path": "frontend"
+    },
+    {
+      "name": "backend",
+      "path": "backend"
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "/Users/jaebeen/project/fullstack-practice/backend/venv/bin/python",
+    "python.analysis.useLibraryCodeForTypes": true,
+    "typescript.tsdk": "./frontend/.yarn/sdks/typescript/lib",
+    "typescript.enablePromptUseWorkspaceTsdk": true,
+    "biome.enabled": false,
+    "editor.formatOnSave": true,
+    "[javascript][typescript][typescriptreact][javascriptreact]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[python]": {
+      "editor.defaultFormatter": "ms-python.black-formatter"
+    }
+  },
+  "extensions": {
+    "recommendations": [],
+    "unwantedRecommendations": [
+      "biomejs.biome"
+    ]
+  }
+}

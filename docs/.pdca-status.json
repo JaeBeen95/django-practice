@@ -1,0 +1,117 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-04-29T01:37:42.271Z",
+  "activeFeatures": [
+    "frontend",
+    "todos",
+    "config"
+  ],
+  "primaryFeature": "frontend",
+  "features": {
+    "frontend": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-29T01:26:31.624Z",
+        "lastUpdated": "2026-04-29T01:29:58.461Z"
+      },
+      "lastFile": "/Users/jaebeen/project/fullstack-practice/frontend/src/App.tsx"
+    },
+    "todos": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-29T01:36:06.562Z",
+        "lastUpdated": "2026-04-29T01:37:29.032Z"
+      },
+      "lastFile": "/Users/jaebeen/project/fullstack-practice/backend/todos/tests.py"
+    },
+    "config": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-04-29T01:37:38.525Z",
+        "lastUpdated": "2026-04-29T01:37:42.271Z"
+      },
+      "lastFile": "/Users/jaebeen/project/fullstack-practice/backend/config/wsgi.py"
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Dynamic",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-04-29T01:06:15.708Z",
+    "onboardingCompleted": false,
+    "lastActivity": "2026-04-29T01:37:42.271Z"
+  },
+  "history": [
+    {
+      "timestamp": "2026-04-29T01:26:31.624Z",
+      "feature": "frontend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-29T01:29:13.038Z",
+      "feature": "frontend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-29T01:29:54.556Z",
+      "feature": "frontend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-29T01:29:58.461Z",
+      "feature": "frontend",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-29T01:36:06.562Z",
+      "feature": "todos",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-29T01:36:09.194Z",
+      "feature": "todos",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-29T01:37:29.032Z",
+      "feature": "todos",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-29T01:37:38.525Z",
+      "feature": "config",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-04-29T01:37:42.271Z",
+      "feature": "config",
+      "phase": "do",
+      "action": "updated"
+    }
+  ]
+}
